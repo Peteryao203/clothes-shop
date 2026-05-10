@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMINA | Luxury Fashion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "background": "#fdf8f8",
+                    "tertiary-fixed": "#e6e2df",
+                    "surface-container": "#f1edec",
+                    "on-surface": "#1c1b1b",
+                    "on-tertiary-container": "#888584",
+                    "tertiary-fixed-dim": "#cac6c4",
+                    "surface-variant": "#e5e2e1",
+                    "secondary-fixed": "#ffdad8",
+                    "on-primary-fixed": "#1b1b1c",
+                    "on-background": "#1c1b1b",
+                    "surface-container-high": "#ebe7e6",
+                    "secondary-container": "#ff6b6b",
+                    "on-primary-fixed-variant": "#474746",
+                    "inverse-on-surface": "#f4f0ef",
+                    "surface-container-low": "#f7f3f2",
+                    "on-primary-container": "#878585",
+                    "inverse-surface": "#313030",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-highest": "#e5e2e1",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-bright": "#fdf8f8",
+                    "on-secondary": "#ffffff",
+                    "outline": "#747878",
+                    "tertiary": "#050504",
+                    "tertiary-container": "#1f1e1d",
+                    "on-secondary-container": "#6d0010",
+                    "surface": "#fdf8f8",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "on-secondary-fixed": "#410006",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#ddd9d8",
+                    "primary-container": "#1e1e1e",
+                    "primary": "#040505",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "outline-variant": "#c4c7c7",
+                    "secondary": "#ae2f34",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#c8c6c5",
+                    "on-surface-variant": "#444748",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "section-gap": "80px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "h2": ["Inter"],
+                    "h1-mobile": ["Inter"],
+                    "h3": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "h1-desktop": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h1-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "h1-desktop": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(28, 27, 27, 0.8), rgba(28, 27, 27, 0.1));
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-surface-container-highest/95 backdrop-blur-md shadow-sm docked full-width top-0 sticky z-50 h-20 w-full">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-margin-desktop h-full">
+<div class="flex items-center gap-stack-lg">
+<span class="text-h3 font-h3 tracking-tighter text-primary dark:text-primary-fixed-dim">LUMINA</span>
+<nav class="hidden md:flex gap-stack-lg items-center ml-stack-lg">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-label-bold hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-md hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Products</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-md hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">About</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-md hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="relative hidden lg:block">
+<input class="bg-surface-container-low border-none rounded-lg px-4 py-2 text-body-sm focus:ring-1 focus:ring-primary w-64" placeholder="Search" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+<div class="flex gap-stack-sm">
+<button class="p-2 hover:bg-surface-variant rounded-full transition-colors Active: scale-95 opacity-80">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-surface-variant rounded-full transition-colors Active: scale-95 opacity-80">
+<span class="material-symbols-outlined text-primary">person</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[819px] w-full overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A sophisticated editorial fashion photograph of a model in a sharp charcoal suit standing against a brutalist architectural backdrop. The lighting is dramatic and directional, creating high contrast shadows that emphasize the minimalist aesthetic. The overall atmosphere is premium and refined, with a cool-toned color palette of grays and deep blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyiFfDsaubTP3kLK8dXbLCepGCyD_8wPq8y4bgMQl6c7u4JumDIXziKAmD86DyFSp-Gd-6i9z3xze1r-vpaNjLw3gYbrU58r1wLa6DLq_U6GOgyM_mCP_Dwgbei7kZmzWKoDEUpcuURer_75SrTVMuvl0NB-o0nqTbAdzTkGeD6MLJfaWE6PQaZo1i29nJYZZLjuV8wbJXas1rmStYxTN4KgGU7xxvDW6yIDNlmikWFOHtQeJxD06ayjCxEVGnJQT0px6Guw8QcEk"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative z-10 h-full max-w-[1280px] mx-auto px-margin-desktop flex flex-col justify-center items-start">
+<h1 class="font-h1-desktop text-h1-desktop text-white max-w-xl mb-stack-md">Refine Your Style</h1>
+<p class="text-body-lg font-body-lg text-surface-variant max-w-lg mb-stack-lg">Discover curated luxury essentials designed for the modern individual who values effortless elegance and precision.</p>
+<button class="bg-secondary-container text-white px-stack-lg py-4 rounded-lg font-label-bold hover:brightness-110 transition-all Active: scale-95">
+                    Shop Now
+                </button>
+</div>
+</section>
+<!-- Featured Categories -->
+<section class="py-section-gap max-w-[1280px] mx-auto px-margin-desktop">
+<h2 class="font-h2 text-h2 text-primary mb-stack-lg">Featured Collections</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Women -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-end studio portrait of a woman wearing a minimalist ivory silk blouse and tailored black trousers. The setting is bright and airy with soft ambient lighting characteristic of a boutique showroom. The image feels clean and sophisticated, focusing on the texture and flow of the high-quality fashion materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCZc9czs6APrNvhXykSBsKVk3Zh4_PRe3v58y742D-Rg_ry5B4SBlEZGeVjjqYeTUDPQLib9CkbHSTv95VBm7wiokpDjMGYoUmuKOrm00_NAeew8WSRkPXhMUZWTzUVGOf8ibNrH2-7wLicd3Jrs_QK_bcbH6YEYOU9GRREB4LXELMl2Wg_s5ZIiPMaNw5xO0hm-K7TthUbo544rkBINt0OWUWGXdKMraK0LGdprn1nfj0Y6PkylU9JsSZqFHieP5im3HLA6Gcz3o"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-stack-lg left-stack-lg">
+<span class="text-h3 font-h3 text-white">Women</span>
+<div class="w-12 h-[2px] bg-white mt-2 group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<!-- Men -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up shot of a man in a navy wool coat over a cashmere turtleneck, walking through a sleek urban environment with mirrored glass windows. The lighting is diffused daylight, highlighting the premium craftsmanship of the garments. The aesthetic is contemporary, masculine, and understated luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeeNK8fro6soOFaXuaiS_SRFLz286zhtaBXazA7rj-q9CAkAhcGVDrDJhGSrDmSV_LWqHbNFjfo9JE1wXHKAtYhxiXhjWIwDFRHK7CBOlJqGkRdMSLIQ-Avtpo-xGakF6pnfc9g3tJ9GCbksfFGgnG0DLwpPt6SSwrRxV35qL4Me9km-_bpTjP0mcJb50xCK0AylE4fOAGocIIDD9ejNfV8QMPzsUe8ZJfJbjnLnpiDO_b87flssLchb0sHyYztj0GwA16FADpONo"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-stack-lg left-stack-lg">
+<span class="text-h3 font-h3 text-white">Men</span>
+<div class="w-12 h-[2px] bg-white mt-2 group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<!-- Accessories -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An artistic flat-lay of luxury accessories including a black leather handbag, gold minimalist jewelry, and oversized sunglasses on a light gray stone surface. Soft natural light creates gentle shadows, emphasizing the premium quality and refined design of each item in a minimalist, boutique-style composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1iTW0veV_LfLHdyXPWyoBbu6d7i1oo2uqhSVJnY3GNPJsZFZ9ESOMShEFX0739GDel-KA9UmYdHgRrnxOJuZGTpzLFtWPyim7f6h_cIgjhvV2vDjztqL5zuzAW3XEOFkosBpYPwIdvs-oXOXQ2ZX_wIOa_FSx7lX9AUr_og3sdi7Kl94DeYaUphbotkKZjWRyuMeV-6bOb3MfuOmYWU3XvMedj-59-dgh0MrBwIgxUZ5YNJbp5C0g-G-wPppI-L59ON53K_zdkGg"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-stack-lg left-stack-lg">
+<span class="text-h3 font-h3 text-white">Accessories</span>
+<div class="w-12 h-[2px] bg-white mt-2 group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers -->
+<section class="py-section-gap bg-surface-container-low">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-lg">
+<h2 class="font-h2 text-h2 text-primary">Best Sellers</h2>
+<a class="text-body-md font-label-bold text-primary hover:underline underline-offset-4 transition-all" href="#">View All</a>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<img class="w-full aspect-[3/4] object-cover" data-alt="Product photography of a sleek black leather trench coat displayed on a minimal mannequin. Studio lighting highlights the smooth grain of the leather and the expert tailoring. The background is a soft neutral gray, maintaining focus on the garment's silhouette and premium material." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6Ya8vC-Ra4jV5hNh-zET44za6F8A0XQkAyK63vfD4dTgavvTPvE9kyqOguvrHHVx2HSpf5iQnU6-yAPOqMYQy_qfekMR2t7V4Pp8SrAR_nO9so0zde0jVzSbzT5jcZsuS5aX_qKoI4Q-YZHpKPnPYlHSLZj6NKtTSQIQDQl3g422svEgXuu0Tr6MzmCwge3UGmi4l36Z1-Cw8peC1hdH_Z-Cp3OYhpd_-NCN1N8Eevi_iM9d2zh4TsnV7q05lNg8cYWMZml7CDiE"/>
+<button class="absolute bottom-4 left-4 right-4 bg-primary text-white py-3 rounded-lg opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-bold flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span> Add to Cart
+                            </button>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Sculpted Leather Coat</h3>
+<p class="font-label-bold text-body-md text-primary">$890</p>
+</div>
+<!-- Product 2 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<img class="w-full aspect-[3/4] object-cover" data-alt="A clean product shot of a beige cashmere sweater with a ribbed mock neck. The lighting is warm and soft, emphasizing the fuzzy texture and premium quality of the knitwear. Set against a minimalist white backdrop, evoking a sense of quiet luxury and comfort." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfkPVqVPp6QUxdVCSbEofPEVT3MCSgyVPa-wuy7omB9CQTulewKWRVH3xSBNZD-6ykRTn970RaADWIYPdHpQVJKFNRHeyfKwuR4eEDOmSrUvBokKSIs9phXS4CUltYuxIaotdu8OBnb4i0YpYSIe0FmJgb6e32T1Wstn5UfuWyQr0SQnrt5Mc4W3yn5kca9Fpm3RaR2JiDKqe2wf5s0Hi1xWDOevn4Za8j4KlNHCYNGixkixkKoxeOikAyIs_ntmnN3eoDr_nnI7E"/>
+<button class="absolute bottom-4 left-4 right-4 bg-primary text-white py-3 rounded-lg opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-bold flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span> Add to Cart
+                            </button>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Cashmere Mock Neck</h3>
+<p class="font-label-bold text-body-md text-primary">$320</p>
+</div>
+<!-- Product 3 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<img class="w-full aspect-[3/4] object-cover" data-alt="Product shot of a structured black leather shoulder bag with gold-plated hardware. The lighting is high-key with crisp highlights on the metal and a soft shadow on the white floor. The aesthetic is extremely polished and luxury-focused, showcasing the bag's sleek geometric lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWOvb1PT4MIOrDuZzZ1XRiE84soCjoCvTbo_fKknXa2M-iOTmSdVxrYdQ36-m01cFSJXDX6Uxjg4f3GuQqio22VOM2RUiPvPu4X5pucnwt3xEChOncNMkapdQio9Csv4L68NqgthhPP7AzR9jvLQ8qeD0X7YXj_65ERt6wKnbdyFnMOeBY_NP7Dh1V-lVGYTGftXHfSroD5TC3a8dWjc9ZCXfrhIgm1624sPvlJAIf5TsltMAwppgjfQexCEDlLxI3rZCDvVEUx00"/>
+<button class="absolute bottom-4 left-4 right-4 bg-primary text-white py-3 rounded-lg opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-bold flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span> Add to Cart
+                            </button>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Iconic Frame Bag</h3>
+<p class="font-label-bold text-body-md text-primary">$1,250</p>
+</div>
+<!-- Product 4 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<img class="w-full aspect-[3/4] object-cover" data-alt="High-fashion product photography of tailored wide-leg trousers in a charcoal wool blend. The trousers are displayed in a dynamic pose that highlights the drape and movement of the fabric. Soft architectural lighting creates a sophisticated boutique atmosphere against a light grey wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALq7UeS5sojh5Rec0wJkMyoMPyFMqzd8oR8hWKzNGDCVevtyXOiU4-3KmAAHfDLa4syri_htkPd5dixUfSYsgyhMIvw__VC3pnjYcDPk6KWWoIyUVcAZvOS_F2hAxRHqGDWxajp4MKNpsexy2rChrjZAGB-6rdINFa6XkVpbWTfmUhAcj8fEWNitSxOn8XkvWOrlgzB81WlEbBhsswd2cE6TiyUgRrNsnZ4ibXddyPTdouRHpoGVsCv_vBJMBjGJnPnfuiRjLMCHc"/>
+<button class="absolute bottom-4 left-4 right-4 bg-primary text-white py-3 rounded-lg opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-bold flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">add</span> Add to Cart
+                            </button>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Pleated Wool Trousers</h3>
+<p class="font-label-bold text-body-md text-primary">$295</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotional Banner -->
+<section class="relative bg-primary overflow-hidden py-24">
+<div class="absolute inset-0 opacity-40">
+<img class="w-full h-full object-cover" data-alt="A blurred, atmospheric background image of a high-fashion runway show. Warm golden lights illuminate the silhouettes of models and spectators, creating a sense of exclusivity and excitement. The palette is dominated by deep blacks and amber glows, providing a premium texture for a sale banner." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADF_0geqjpWmGhDE8zeRMYuWCvxoYPUjTRnOy6JhneITyU-6EAO7-eyKjTYT_J72Sjx6uKDqdPDyZB9K2xBdnPc28h-oO4vQoqi-O9sJNK8hofXIpzVzXsjdc8l4B7YEubo5zvN3iOIy_gJCUvPUQ6pee0NZ_Lx6orsQNdygDBEnjbDg9uAVW6CxNJfOVleBubFzHZz2OIOIn0UKR8T-NTcoYrHtfj8tZUrXpivzr_otv3kD82Z3ZcovEaTksDgZeMaDwRlGOYsWM"/>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-margin-desktop text-center">
+<span class="text-white font-label-bold uppercase tracking-widest block mb-4">Seasonal Event</span>
+<h2 class="font-h1-desktop text-h1-desktop text-white mb-stack-md">Summer Sale — Up to 50% Off</h2>
+<p class="text-surface-variant text-body-lg mb-stack-lg max-w-2xl mx-auto">Elevate your wardrobe with our signature pieces, now available at exclusive seasonal pricing for a limited time.</p>
+<div class="flex justify-center gap-stack-md">
+<button class="bg-secondary-container text-white px-10 py-4 rounded-lg font-label-bold hover:brightness-110 transition-all">Shop the Sale</button>
+<button class="bg-transparent border border-white text-white px-10 py-4 rounded-lg font-label-bold hover:bg-white hover:text-primary transition-all">New Markdowns</button>
+</div>
+</div>
+</section>
+<!-- New Arrivals -->
+<section class="py-section-gap max-w-[1280px] mx-auto px-margin-desktop">
+<h2 class="font-h2 text-h2 text-primary mb-stack-lg">New Arrivals</h2>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- New 1 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<span class="absolute top-4 left-4 z-10 bg-secondary-container text-white text-[10px] font-label-bold px-2 py-1 rounded-full uppercase tracking-tighter">New</span>
+<img class="w-full aspect-[3/4] object-cover" data-alt="Studio shot of a minimalist white oversized blazer on a simple hanger. High-key lighting creates a pristine, commercial look. The fabric texture is sharp and detailed, emphasizing the premium cotton-linen blend. The background is a clean off-white gradient, perfect for a high-end web store." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBciX0AzSIehEuC4PxSctcjtdy2ooObMSr7OVgY-g4ELDS4GVEkFMNDLLBrPKmlYaRO_XsgBJGscBPeV9SWSekpbq-Dpo4N1JOk7tq_8kr5oRgYw76q1gH-QLzcDfU-VO8l3xbk4kYjccI5HlIpGs4uvnz4cki28BtZb8__E6F0rRhF0wQ7H4UyFIPFQp5Xt_yFTI5RCZNrtaxYCWEl2UGC2T07hZfT1i0oZVDqhMDMFdfMQpTreWz-0cIcsdA2zDcu_GILZgSNhG8"/>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Linen Structure Blazer</h3>
+<p class="font-label-bold text-body-md text-primary">$450</p>
+</div>
+<!-- New 2 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<span class="absolute top-4 left-4 z-10 bg-secondary-container text-white text-[10px] font-label-bold px-2 py-1 rounded-full uppercase tracking-tighter">New</span>
+<img class="w-full aspect-[3/4] object-cover" data-alt="Editorial close-up of a pair of high-waisted silk palazzo pants in a rich forest green color. The fabric is shimmering under soft spotlight, highlighting its luxurious sheen and fluid movement. The composition is artistic and emphasizes the premium drape of the garment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtIjyV8YNFJfe4IXk2QqzTzddyAdCWxInPjQlD7g8fk76Rd3f4Hzn7ZtqbLcf72U0Lmesmu1dN0EmJzykAU1xP9mQjd3VNZLl9stWRWuuvqLvpDfRmZcwN0LL2gLz2yOIpap1LjkpezYavmwtGWz0bGzDnWAQXQgVN5FhXwZxlWwMUMxXiZR1Jf76uyNsidJbPE26aDfMH0zF3y9_wQXmz2SJL2HWW6GFNpZ_88Xk_zCnSZADK6oU2ztgDVk51FJWDv8ydbLjKjIs"/>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Silk Palazzo Trousers</h3>
+<p class="font-label-bold text-body-md text-primary">$380</p>
+</div>
+<!-- New 3 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<span class="absolute top-4 left-4 z-10 bg-secondary-container text-white text-[10px] font-label-bold px-2 py-1 rounded-full uppercase tracking-tighter">New</span>
+<img class="w-full aspect-[3/4] object-cover" data-alt="Product photography of a minimalist charcoal grey wool suit jacket. The lighting is professional and moody, with rim lighting that defines the sharp shoulders and collar. The dark tones communicate a sense of power and refined executive style in a luxury fashion context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVstw_CPAzQjyJvEVyCKIkvnrdT7jqOCjXbD4Ry-A5EGbiL0NclXmlgY5IDavRAqMNvqUl8mvrSARTSEbZrSvDS6n_ghaR0eXv4p2d5mcamFIwdTyf3F4bOE-Bk79vZ9fUU1bmZtlarCK4B2d4AWEz3GrNMxv75nLvAIxracp1r6SNjw-VIjXozEzkUJ3b2tY_TlkBCNgrCLNrpUuGA0klIPsBs5w6mhCq0jxpYdAGyt6BL7lSMvTEfZCUG9yXxuTUd3bpB-4YGxY"/>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Executive Wool Blazer</h3>
+<p class="font-label-bold text-body-md text-primary">$620</p>
+</div>
+<!-- New 4 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.04)] mb-stack-sm">
+<span class="absolute top-4 left-4 z-10 bg-secondary-container text-white text-[10px] font-label-bold px-2 py-1 rounded-full uppercase tracking-tighter">New</span>
+<img class="w-full aspect-[3/4] object-cover" data-alt="Close-up of minimalist black leather Chelsea boots on a white platform. The studio lighting creates a crisp highlight along the polished leather surface, emphasizing the sleek silhouette and high-quality construction. The image is clean, modern, and focuses on the craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdPJy3h87QtQuMaVn5fPFN_Tvkb5cPtElJuCLWB4BSxwbdt17c_qjO7259u4BGKpQkIhDS72tw_1r-Qwu3qc0_GTUH5LdLPmRGgCwcrDWQussXTPQh7pJItMUpz3h_naV6wGgNu7EqVSlvaj1VAWokVdPwMd9q-ds18hSCOYucK_1Wbe82x5-5eeuJRgoVv-XrCwGSKkUKefMVPxBP9O_RQKYrfr3l90Fxk0oEGNeXRciEKHKFy4ZXfK_D-QFIDn-2JaW1IhJAHCU"/>
+</div>
+<h3 class="font-body-md text-body-md text-primary">Sleek Chelsea Boots</h3>
+<p class="font-label-bold text-body-md text-primary">$340</p>
+</div>
+</div>
+</section>
+<!-- Customer Reviews -->
+<section class="py-section-gap bg-surface-container">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 text-primary mb-4">Lumina Experiences</h2>
+<p class="text-on-surface-variant text-body-md">What our community is saying about our latest collections.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review 1 -->
+<div class="bg-surface p-stack-lg rounded-lg shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex text-[#FFB800] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface text-body-md mb-6 italic">"The quality of the cashmere sweater is unparalleled. It's soft, perfectly weighted, and the fit is exactly as described. A true luxury staple."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img data-alt="Portrait of a sophisticated woman in her 30s with a natural, minimalist look. The lighting is soft and flattering, suitable for a professional testimonial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMpShfGZ7PXvRQ-i0hFOg3T8VFTOJvm4vSInMPb_ZMsFBPhdbtU-byW8LI790uditfqJzYmNCfQ5Fb4hGAtElJDI7nx-SQ2TyjGVyO8PxrVBTOQ9uJeN6QcIh-0vqV9TUPhcClTi4HC7kE6csZrQg7lIuuPjnR8SZb4WBXKCcn3wKEGpB-n1zjYhWAT6sfS_vTJPtAKSVZ9It_TCuM3Vvqyp0Pjf-b4vrGcfMkTSwXA_B0fSHSAjDX1W6-lJ3TAhV4FfmcMUjI64o"/>
+</div>
+<div>
+<p class="font-label-bold text-primary text-body-sm">Eleanor R.</p>
+<p class="text-on-surface-variant text-[12px]">Verified Buyer</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface p-stack-lg rounded-lg shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex text-[#FFB800] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface text-body-md mb-6 italic">"LUMINA has become my go-to for minimalist professional wear. Their tailoring is impeccable and the customer service is wonderful."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img data-alt="Portrait of a modern, stylish man with a clean beard and short hair. He is wearing a minimalist black turtleneck, looking confidently at the camera. The background is a simple gray, evoking a sense of modern urban professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk2A0DfAaonX2W0vOyLsGSlImC74v4Lu_9XF80rK0Q_PKLuLYNWJcBKqthpXjI7GCsffQQBJDmMkDtH748wV5uaJU_dPvLbx_7iqd9GbAfOL0EpyEOkcWrAivWeYNNo8jCLyU-7KLKbeviEGL-cT2OXwacNS_mA-LShkJXb-u_4ZT8uGzQQpo5oP55bQA7d6nnlW8F9yObQKmkNN66GDy1Mkuj-LEZAl9luVCm8qcyEdvtBdOW6SGm6pMDRDWzIlJZfW9w7fgOmM8"/>
+</div>
+<div>
+<p class="font-label-bold text-primary text-body-sm">Julian M.</p>
+<p class="text-on-surface-variant text-[12px]">Verified Buyer</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface p-stack-lg rounded-lg shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex text-[#FFB800] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface text-body-md mb-6 italic">"Fast shipping and the packaging felt like a gift to myself. The leather bag is even more stunning in person. Highly recommend."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img data-alt="Close-up portrait of a chic woman with elegant features and stylish eyewear. The shot is high-contrast black and white, highlighting her sophisticated style and the clean, modern aesthetic of the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-mM2XH0CMgyyfXIZBHXp2ob76swI3hZqA1tX47DirKdosn_Fv38mJl6w6002Ec3qht5-R1DblyjXcwqnpiAt6-aPL7vY5JO_zUKZZ4W6kPnKi_8R17xpcMKxEsSXuxonUWVrikDKZ49pNCkFL2x5nsHI6foexEDCjhhi2u7Mi0EwFJWa9BTeyQ0eZSgeYmBUYWHa5Ru3Qm4VjWjcqz6oggsU2xOhN5jzibPgKH6stSN1TQlAze9CZhRZsjzJa0L-05-BjGK3qJzc"/>
+</div>
+<div>
+<p class="font-label-bold text-primary text-body-sm">Sasha K.</p>
+<p class="text-on-surface-variant text-[12px]">Verified Buyer</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-section-gap max-w-[800px] mx-auto px-margin-desktop text-center">
+<h2 class="font-h2 text-h2 text-primary mb-4">Stay in the Light</h2>
+<p class="text-on-surface-variant text-body-md mb-stack-lg">Join the LUMINA circle for exclusive early access to new collections, seasonal editorials, and curated styling tips.</p>
+<form class="flex flex-col sm:flex-row gap-stack-sm max-w-md mx-auto">
+<input class="flex-grow bg-white border border-outline-variant rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-all" placeholder="Enter your email" type="email"/>
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-label-bold hover:bg-[#333333] transition-all Active: scale-95" type="submit">Subscribe</button>
+</form>
+<p class="text-[12px] text-on-surface-variant mt-4">By subscribing, you agree to our Privacy Policy and Terms of Service.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-dim w-full bottom-0">
+<div class="max-w-[1280px] mx-auto px-margin-desktop py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="flex flex-col gap-4">
+<span class="text-h3 font-h3 font-bold text-primary dark:text-primary-fixed-dim">LUMINA</span>
+<p class="text-on-surface-variant text-body-sm">Defining modern luxury through minimalist design and premium craftsmanship since 2024.</p>
+<div class="flex gap-4 mt-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">favorite</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-bold text-primary uppercase text-[12px] tracking-widest mb-2">Shop</h4>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">New Arrivals</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Best Sellers</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Women</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Men</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-bold text-primary uppercase text-[12px] tracking-widest mb-2">Company</h4>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">About Lumina</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Sustainability</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Careers</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Journal</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-bold text-primary uppercase text-[12px] tracking-widest mb-2">Support</h4>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Shipping &amp; Returns</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container font-body-sm hover:underline decoration-1 underline-offset-4 transition-all" href="#">Contact Us</a>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-margin-desktop py-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant text-body-sm">© 2024 LUMINA Luxury Fashion. All rights reserved.</p>
+<div class="flex gap-stack-lg">
+<span class="text-on-surface-variant text-body-sm">English (US)</span>
+<span class="text-on-surface-variant text-body-sm">USD $</span>
+</div>
+</div>
+</footer>
+</body></html>
